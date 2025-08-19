@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<meta name="description" content="Portfolio of Yuvraj Singh — B.Tech CSE (Data Science). Projects, experience, skills, certifications and achievements." />
+	<title>Yuvraj Singh — Portfolio</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="styles.css" />
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%93%8A%3C/text%3E%3C/svg%3E" />
+	<link rel="preload" href="assets/profile.jpg" as="image" />
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" referrerpolicy="no-referrer" />
+
+	<script src="https://unpkg.com/three@0.157.0/build/three.min.js" defer></script>
+	<script src="script.js" defer></script>
+</head>
+<body>
+	<canvas id="bg" aria-hidden="true"></canvas>
+
+	<header class="site-header">
+		<nav class="nav">
+			<a class="brand" href="#home">YS</a>
+			<ul class="nav-links">
+				<li><a href="#home">Home</a></li>
+				<li><a href="#education">Education</a></li>
+				<li><a href="#experience">Experience</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#skills">Skills</a></li>
+				<li><a href="#certifications">Certifications</a></li>
+				<li><a href="#achievements">Achievements</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main>
+		<section id="home" class="section hero">
+			<div class="hero-content">
+				<div class="hero-text reveal">
+					<h1>Yuvraj Singh</h1>
+					<p class="subtitle">B.Tech CSE (Data Science) • PSIT, Kanpur</p>
+					<p class="meta">Kanpur, Uttar Pradesh • <a href="tel:+919129897329">+91 9129897329</a> • <a href="mailto:rajyadav57136@gmail.com">rajyadav57136@gmail.com</a></p>
+					<div class="socials">
+						<a href="https://www.linkedin.com/in/yuvraj-singh-a61230262/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+						<a href="https://github.com/yuvraj9129" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+						<a href="https://leetcode.com/u/DS1B_1641540131/" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+					</div>
+					<div class="cta">
+						<a class="button primary" href="#projects">View Projects</a>
+						<a class="button ghost" href="#contact">Contact Me</a>
+					</div>
+				</div>
+				<div class="hero-image reveal">
+					<img src="assets/profile.jpg" alt="Yuvraj Singh portrait" onerror="this.onerror=null;this.src='https://api.dicebear.com/7.x/initials/svg?seed=Yuvraj%20Singh&backgroundType=gradientLinear&fontFamily=Helvetica&radius=50';" />
+				</div>
+			</div>
+		</section>
+
+		<section id="education" class="section">
+			<h2 class="section-title reveal">Education</h2>
+			<div class="timeline">
+				<div class="card reveal">
+					<h3>B.Tech (CSE - Data Science)</h3>
+					<p class="org">Pranveer Singh Institute of Technology • 2022–2026</p>
+					<p class="detail">Percentage: 69.2% (up to 5 semesters)</p>
+				</div>
+				<div class="card reveal">
+					<h3>12th (UP Board) — 70%</h3>
+					<p class="org">J.K.D International Inter School • 2021–2022</p>
+				</div>
+				<div class="card reveal">
+					<h3>10th (UP Board) — 80%</h3>
+					<p class="org">J.K.D International Inter School • 2020–2021</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="experience" class="section">
+			<h2 class="section-title reveal">Experience</h2>
+			<div class="grid">
+				<article class="card reveal">
+					<div class="card-top">
+						<h3>Data Science Intern</h3>
+						<span class="pill">Cognifyz Technologies</span>
+					</div>
+					<p class="period">Sept 2024 – Oct 2024</p>
+					<ul class="bullets">
+						<li>Applied data preprocessing, visualization, and ML techniques.</li>
+						<li>Hands-on project-based learning under professional mentorship.</li>
+					</ul>
+					<div class="card-actions">
+						<a class="button small" href="https://drive.google.com/file/d/1maIsPM1MkDcwRUitPtdnNl-sfwByhqFt/view?usp=sharing" target="_blank" rel="noopener">View Letter</a>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section id="projects" class="section">
+			<h2 class="section-title reveal">Projects</h2>
+			<div class="grid projects">
+				<article class="card reveal">
+					<h3>Zomato Foodie Clone</h3>
+					<p>Full‑stack app: restaurant discovery, Razorpay payments, Google Maps API.</p>
+					<div class="card-actions">
+						<a class="button small" href="https://zomatofoodieclone.netlify.app/" target="_blank" rel="noopener">Live Demo</a>
+					</div>
+				</article>
+				<article class="card reveal">
+					<h3>AgriDoc Pro</h3>
+					<p>Crop disease detection (~85–90% accuracy) and automated advisory system.</p>
+					<div class="card-actions">
+						<a class="button small" href="https://yuvrajagridocapp.streamlit.app/" target="_blank" rel="noopener">Live App</a>
+					</div>
+				</article>
+				<article class="card reveal">
+					<h3>Digit Classification (MNIST CNN)</h3>
+					<p>CNN model with 98%+ accuracy on MNIST.</p>
+					<div class="card-actions">
+						<a class="button small" href="https://github.com/yuvraj9129/Digit-Classification-/tree/main" target="_blank" rel="noopener">Source Code</a>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section id="skills" class="section">
+			<h2 class="section-title reveal">Skills</h2>
+			<div class="skills-grid">
+				<div class="card reveal">
+					<h3><i class="fa-solid fa-code"></i> Programming</h3>
+					<p>C++, C, Python, Java, SQL</p>
+				</div>
+				<div class="card reveal">
+					<h3><i class="fa-solid fa-globe"></i> Web</h3>
+					<p>HTML, CSS, JavaScript, ReactJS</p>
+				</div>
+				<div class="card reveal">
+					<h3><i class="fa-solid fa-database"></i> Databases</h3>
+					<p>MySQL, Oracle, MongoDB, Firebase</p>
+				</div>
+				<div class="card reveal">
+					<h3><i class="fa-solid fa-robot"></i> Libraries & Tools</h3>
+					<p>Pandas, NumPy, TensorFlow, PyTorch, Scikit‑learn, Jupyter Notebook, Git, VS Code</p>
+				</div>
+				<div class="card reveal">
+					<h3><i class="fa-solid fa-people-group"></i> Soft Skills</h3>
+					<p>Analytical Thinking, Troubleshooting, Collaboration, Technical Communication</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="certifications" class="section">
+			<h2 class="section-title reveal">Certifications</h2>
+			<div class="grid">
+				<article class="card reveal">
+					<h3>Career Essentials in Data Analysis</h3>
+					<p>Microsoft & LinkedIn</p>
+					<a class="button small" href="https://drive.google.com/file/d/1D4BPbw5B8k_h0nJlY-dn7IhOdg7TM9PX/view?usp=sharing" target="_blank" rel="noopener">View</a>
+				</article>
+				<article class="card reveal">
+					<h3>AWS Cloud Practitioner Essentials</h3>
+					<p>AWS</p>
+					<a class="button small" href="https://drive.google.com/file/d/1YvRBjled4FPIiLB0qYLQxdH3xtHu1i4x/view?usp=sharing" target="_blank" rel="noopener">View</a>
+				</article>
+				<article class="card reveal">
+					<h3>Salesforce AI Champion — Agentforce</h3>
+					<p>Salesforce</p>
+					<a class="button small" href="https://drive.google.com/file/d/1DNm5r0wXCKe_-IJlbrX1KbAC9ztOEisu/view?usp=sharing" target="_blank" rel="noopener">View</a>
+				</article>
+				<article class="card reveal">
+					<h3>Nestlé E-Learning 2025 | Sustainability</h3>
+					<p>Nestle</p>
+					<a class="button small" href="https://drive.google.com/file/d/11mUbo_NfyeAuJfYAPk14lYLBvr6064i6/view?usp=sharing" target="_blank" rel="noopener">View</a>
+				</article>
+				<article class="card reveal">
+					<h3>Software Engineer Intern</h3>
+					<p>HackerRank</p>
+					<a class="button small" href="https://drive.google.com/file/d/1PBQT-hl-XlyZJaQwlmuf-QBiymyz8g3F/view?usp=sharing" target="_blank" rel="noopener">View</a>
+				</article>
+			</div>
+		</section>
+
+		<section id="achievements" class="section">
+			<h2 class="section-title reveal">Achievements</h2>
+			<ul class="achievements reveal">
+				<li>4★ in Problem Solving, 3★ in Python on HackerRank (19,093 Hackos).</li>
+				<li>Solved 250+ problems on <a href="https://leetcode.com/u/DS1B_1641540131/" target="_blank" rel="noopener">LeetCode</a>.</li>
+				<li>Recognized as Salesforce AI Champion & Agentblazer (11,400+ points, 39 badges).</li>
+			</ul>
+		</section>
+
+		<section id="contact" class="section">
+			<h2 class="section-title reveal">Contact</h2>
+			<div class="contact-wrapper">
+				<form id="contactForm" class="card reveal">
+					<div class="field">
+						<label for="name">Name</label>
+						<input type="text" id="name" name="name" placeholder="Your name" required />
+					</div>
+					<div class="field">
+						<label for="email">Email</label>
+						<input type="email" id="email" name="email" placeholder="your@email.com" required />
+					</div>
+					<div class="field">
+						<label for="subject">Subject</label>
+						<input type="text" id="subject" name="subject" placeholder="Reason for reaching out" required />
+					</div>
+					<div class="field">
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+					</div>
+					<div class="form-actions">
+						<button type="submit" class="button primary">Send Message</button>
+						<a class="button ghost" href="mailto:rajyadav57136@gmail.com">Or email directly</a>
+					</div>
+					<p class="hint">This form will open your email app with a prefilled message. For serverless sending, I can wire this up to EmailJS on request.</p>
+				</form>
+				<div class="contact-cards">
+					<a class="card mini reveal" href="tel:+919129897329"><i class="fa-solid fa-phone"></i> +91 9129897329</a>
+					<a class="card mini reveal" href="mailto:rajyadav57136@gmail.com"><i class="fa-solid fa-envelope"></i> rajyadav57136@gmail.com</a>
+					<a class="card mini reveal" href="https://www.linkedin.com/in/yuvraj-singh-a61230262/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<p>© <span id="year"></span> Yuvraj Singh • Built with passion and data</p>
+	</footer>
+
+</body>
+</html>
+
